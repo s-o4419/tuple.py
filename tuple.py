@@ -119,3 +119,20 @@ print(numbers[::3])
 # 12. Reverse a Tuple 
 # We can use slicing to reverse a tuple. 
 animals = ("Cat", "Dog", "Rabbit", "Lion")
+print(animals[::-1])
+
+# Part 3: Tuple Functions and Methods
+# 13. Finding the Number of Items with Len()
+# The len() function counts the items. 
+animals = ("Cat", "Dog", "Lion", "Elephant")
+print(len(animals))
+
+# 14. Checking if an Item Exists with in
+# The keyword checks whether an item exists. 
+fruits = ("Apple", "Banana", "Orange")
+print("Apple" in fruits)
+print("Mango" in fruits)
+
+# 15. Checking if an Item Does Not Exist with not in
+fruits = ("Apple", "Banana", "Orange")
+print("Mango" not in fruits)
