@@ -111,3 +111,11 @@ print(numbers[:])
 # 11. Slicing with Steps 
 # A step tells Python how many positions to skip. 
 numbers = (1, 2, 3, 4, 5, 6, 7, 8)
+print(numbers[::2])
+
+# Another example:
+print(numbers[::3])
+
+# 12. Reverse a Tuple 
+# We can use slicing to reverse a tuple. 
+animals = ("Cat", "Dog", "Rabbit", "Lion")
