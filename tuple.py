@@ -136,3 +136,8 @@ print("Mango" in fruits)
 # 15. Checking if an Item Does Not Exist with not in
 fruits = ("Apple", "Banana", "Orange")
 print("Mango" not in fruits)
+
+# 16. Counting Items with count()
+# The count() method tells us how many times an item appears. 
+numbers = (10, 20, 10, 30, 10, 40)
+print(numbers.count(10))
